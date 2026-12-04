@@ -2,7 +2,7 @@
 FixIt is a civic issue reporter: report potholes, broken streetlights and overflowing bins, upvote reports, and track them from Reported to Fixed. Features ward report cards (A-F), citizen-verified fixes, safe night routes, civic points and streaks, plus Clipbot, a 3D CSS mascot, and a rival that hijacks the site. Pure HTML, CSS and JS.
 # 🛠️ FixIt – Civic Issue Reporter
 
-**🔗 Live demo: [YOUR-LIVE-LINK-HERE](YOUR-LIVE-LINK-HERE)**
+**🔗 Live demo: https://heroic-seahorse-bdc136.netlify.app
 
 Potholes, broken streetlights and overflowing bins go unreported. FixIt lets citizens report them, upvote what matters, and track every issue from **Reported → Acknowledged → In progress → Fixed**. Neighbours, not officers, have the final word on whether a fix is real.
 
